@@ -1,6 +1,6 @@
-import { BrowserRouter, Route, Routes } from "react-router";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 import HomePage from "../pages/public/HomePage";
-import Navigation from "../components/nav/navigation";
+import Navigation from "../components/public/home/nav/navigation";
 
 export default function AppRouter() {
   return (

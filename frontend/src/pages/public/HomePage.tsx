@@ -1,16 +1,16 @@
-import About from "../../components/about/about";
-import Experience from "../../components/experience/experience";
-import Footer from "../../components/footer/footer";
-import Header from "../../components/header/header";
-import Avantage from "../../components/highLight/avantage";
-import NewArrival from "../../components/newArrival/collection";
-import Testimonial from "../../components/testimonial/testimonial";
-import TopBrand from "../../components/topBrand/collection";
-import TopSeller from "../../components/topSeller/collection";
+import About from "../../components/public/home/about/about";
+import Experience from "../../components/public/home/experience/experience";
+import Footer from "../../components/public/home/footer/footer";
+import Header from "../../components/public/home/header/header";
+import Avantage from "../../components/public/home/highLight/avantage";
+import NewArrival from "../../components/public/home/newArrival/collection";
+import Testimonial from "../../components/public/home/testimonial/testimonial";
+import TopBrand from "../../components/public/home/topBrand/collection";
+import TopSeller from "../../components/public/home/topSeller/collection";
 
 export default function HomePage() {
   return (
-    <div>
+    <main>
       <Header />
       <Avantage />
       <TopBrand />
@@ -20,6 +20,6 @@ export default function HomePage() {
       <NewArrival />
       <Testimonial />
       <Footer />
-    </div>
+    </main>
   )
 }
