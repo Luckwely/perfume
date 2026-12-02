@@ -2,7 +2,7 @@ import { LuArrowRight } from "react-icons/lu";
 import collection1 from "../../../../assets/images/perfume_image/collection/bg_fresh_luxe-img-23.png";
 import collection2 from "../../../../assets/images/perfume_image/collection/bg_limited_luxe-img-25.png";
 import collection3 from "../../../../assets/images/perfume_image/collection/bg_signature_luxe-img-17.png";
-import collection4 from "../../../../assets/images/perfume_image/collection/bg_woody_luxe-img-21.png";
+import collection4 from "../../../../assets/images/perfume_image/collection/bg_woody_luxe-img-210.png";
 
 const brands = [
   { img: collection1, name: "Argume aurore" },
