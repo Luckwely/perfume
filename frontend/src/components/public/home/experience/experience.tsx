@@ -11,14 +11,14 @@ const items = [
 export default function Experience() {
   return (
     <section className="relative isolate flex items-center min-h-screen text-white bg-black">
-      <img src={expPhoto} alt="" className="absolute inset-0 -z-10 w-full h-full object-cover" />
+      <img src={expPhoto} alt="" className="absolute -z-10 w-full h-screen object-cover" />
       <div className="w-full px-4 sm:px-8 lg:px-16 py-16">
         <h4 className="text-[#EFBF04]">WHY CHOOSE LUXÉ PARFUM</h4>
-        <h2 className="text-3xl sm:text-4xl lg:text-5xl my-4 uppercase">AN EXPERIENCE WORTHY OF YOU</h2>
-        <p className="max-w-3xl">
+        <h2 className="text-3xl sm:text-4xl lg:text-5xl mt-6 uppercase">AN EXPERIENCE WORTHY OF YOU</h2>
+        <p className="max-w-3xl mt-10">
           From rare ingredients to lasting wear, every LUXÉ composition is crafted to feel unmistakably yours — subtle, refined, and enduring.
         </p>
-        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 mt-8 text-white/80 bg-black/40 p-4 sm:p-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 mt-12 text-white/80 bg-black/40">
           {items.map((it) => (
             <div key={it.title} className="flex items-center p-4 gap-3 border border-[#EFBF04]">
               <div className="shrink-0 text-[#EFBF04] text-5xl">{it.icon}</div>

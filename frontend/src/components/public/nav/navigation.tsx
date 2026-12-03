@@ -4,11 +4,26 @@ import { CiSearch, CiShoppingCart, CiUser } from "react-icons/ci";
 import { HiOutlineMenu, HiOutlineX } from "react-icons/hi";
 
 const links = [
-  { to: "/", label: "Home" },
-  { to: "/produits", label: "Shop" },
-  { to: "/brands", label: "Brands" },
-  { to: "/about", label: "About us" },
-  { to: "/contact", label: "Contact" },
+  {
+    to: "/",
+    label: "Home"
+  },
+  {
+    to: "/shop",
+    label: "Shop"
+  },
+  {
+    to: "/brands",
+    label: "Brands"
+  },
+  {
+    to: "/about",
+    label: "About us"
+  },
+  {
+    to: "/contact",
+    label: "Contact"
+  },
 ];
 
 export default function Navigation() {
@@ -24,8 +39,19 @@ export default function Navigation() {
         {/* Desktop links */}
         <div className="hidden md:flex gap-6 lg:gap-8">
           {links.map((l) => (
-            <NavLink key={l.label} to={l.to}>
-              {l.label}
+            <NavLink
+              key={l.label}
+              to={l.to}
+              className={({ isActive }) =>
+                `flex items-center gap-2 ${isActive ? "text-[#EFBF04]" : ""}`
+              }
+            >
+              {({ isActive }) => (
+                <>
+                  {l.label}
+                  {isActive && <span className="size-1.5 rounded-full bg-[#EFBF04]" aria-hidden="true" />}
+                </>
+              )}
             </NavLink>
           ))}
         </div>
@@ -49,8 +75,20 @@ export default function Navigation() {
       {open && (
         <div className="md:hidden flex flex-col gap-4 px-4 sm:px-8 pb-6 border-t border-white/10 pt-4">
           {links.map((l) => (
-            <NavLink key={l.label} to={l.to} onClick={() => setOpen(false)}>
-              {l.label}
+            <NavLink
+              key={l.label}
+              to={l.to}
+              onClick={() => setOpen(false)}
+              className={({ isActive }) =>
+                ` flex items-center gap-2 ${isActive ? "text-[#EFBF04]" : ""}`
+              }
+            >
+              {({ isActive }) => (
+                <>
+                  {l.label}
+                  {isActive && <span className="size-1 rounded-full bg-[#EFBF04]" aria-hidden="true" />}
+                </>
+              )}
             </NavLink>
           ))}
         </div>

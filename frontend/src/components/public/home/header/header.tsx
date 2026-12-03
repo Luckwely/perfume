@@ -63,7 +63,7 @@ export default function Header() {
         <div
           key={i}
           aria-hidden={i !== current}
-          className={`absolute inset-0 flex items-center transition-opacity duration-1000 ease-in-out ${
+          className={`absolute inset-0 flex items-center transition-opacity duration-800 ease-in-out ${
             i === current ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
           }`}
         >
@@ -71,8 +71,8 @@ export default function Header() {
           <div className="absolute inset-0 bg-black/30" />
           <div className="relative w-full px-4 sm:px-8 lg:px-16 pt-28 pb-24">
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold py-6">{s.title}</h1>
-            <p className="max-w-xl">{s.text}</p>
-            <button className="my-6 py-2 px-6 flex gap-2 items-center bg-[#EFBF04] text-black font-bold rounded-full text-base sm:text-lg">
+            <p className="max-w-xl mt-4">{s.text}</p>
+            <button className="mt-8 py-2 px-6 flex gap-2 items-center bg-[#EFBF04] text-black font-bold rounded-full text-base sm:text-lg">
               {s.cta} <LuArrowRight />
             </button>
           </div>
