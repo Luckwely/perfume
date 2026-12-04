@@ -5,6 +5,7 @@ import Navigation from "../components/public/nav/navigation";
 import Footer from "../components/public/footer/footer";
 import BrandPage from "../pages/public/BrandPage";
 import AboutUsPage from "../pages/public/AboutUsPage";
+import ContactPage from "../pages/public/ContactPage";
 
 export default function AppRouter() {
   return (
@@ -16,6 +17,7 @@ export default function AppRouter() {
           <Route path="/shop" element={<ShopPage />} />
           <Route path="/brands" element={<BrandPage />} />
           <Route path="/about" element={<AboutUsPage />} />
+          <Route path="/contact" element={<ContactPage />} />
         </Routes>
         <Footer />
       </BrowserRouter>
