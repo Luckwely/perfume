@@ -12,7 +12,7 @@ const reviews = names.map((name, i) => ({
 export default function Testimonial() {
   return (
     <section
-      className="flex items-center min-h-screen text-white bg-black bg-cover bg-center bg-no-repeat bg-scroll md:bg-fixed"
+      className="flex items-center min-h-svh text-white bg-black bg-cover bg-center bg-no-repeat bg-scroll md:bg-fixed"
       style={{ backgroundImage: `url(${testimonial})` }}
     >
       <div className="w-full px-4 sm:px-8 lg:px-16 py-16">
@@ -21,7 +21,7 @@ export default function Testimonial() {
         <p className="max-w-3xl mt-10">
           Real voices from the LUXÉ community <br className="hidden md:block" /> moments when a fragrance became a quiet signature, remembered long after the evening ends.
         </p>
-        <div className="mt-12 w-[65%] text-white/80 bg-black/70 backdrop-blur-xs pt-2 sm:pt-4">
+        <div className="mt-12 w-full lg:w-[65%] text-white/80 bg-black/70 backdrop-blur-xs py-6">
           <LoopCarousel
             items={reviews}
             perView={{ base: 1, lg: 2 }}
@@ -29,7 +29,7 @@ export default function Testimonial() {
             interval={5000}
             dots
             renderItem={(r) => (
-              <div className="h-full">
+              <div className="h-full px-12 sm:px-14">
                 <p>{r.text}</p>
                 <div className="flex items-center gap-3 mt-4">
                   <img src={user1} alt={r.name} className="w-9 h-9 rounded-full object-contain" />

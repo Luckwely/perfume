@@ -4,7 +4,7 @@ import about from "../../../../assets/images/perfume_image/about/about_home_luxe
 export default function About() {
   return (
     <section
-      className="flex items-center min-h-screen text-white bg-black bg-cover bg-center bg-no-repeat bg-scroll md:bg-fixed"
+      className="flex items-center min-h-svh text-white bg-black bg-cover bg-center bg-no-repeat bg-scroll md:bg-fixed"
       style={{ backgroundImage: `url(${about})` }}
     >
       <div className="px-4 sm:px-8 lg:px-16 py-16 w-full">

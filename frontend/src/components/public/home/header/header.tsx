@@ -54,7 +54,7 @@ export default function Header() {
 
   return (
     <header
-      className="relative min-h-screen overflow-hidden bg-black text-white"
+      className="relative grid min-h-svh overflow-hidden bg-black text-white"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       aria-roledescription="carousel"
@@ -63,7 +63,7 @@ export default function Header() {
         <div
           key={i}
           aria-hidden={i !== current}
-          className={`absolute inset-0 flex items-center transition-opacity duration-800 ease-in-out ${
+          className={`relative col-start-1 row-start-1 flex items-center transition-opacity duration-800 ease-in-out ${
             i === current ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
           }`}
         >
@@ -83,14 +83,14 @@ export default function Header() {
       <button
         aria-label="Previous slide"
         onClick={prev}
-        className="absolute z-20 left-2 sm:left-4 top-1/2 -translate-y-1/2 p-2 rounded-full bg-black/40 hover:bg-[#EFBF04] hover:text-black transition text-2xl"
+        className="hidden sm:block absolute z-20 left-2 sm:left-4 top-1/2 -translate-y-1/2 p-2 rounded-full bg-black/40 hover:bg-[#EFBF04] hover:text-black transition text-2xl"
       >
         <LuChevronLeft />
       </button>
       <button
         aria-label="Next slide"
         onClick={next}
-        className="absolute z-20 right-2 sm:right-4 top-1/2 -translate-y-1/2 p-2 rounded-full bg-black/40 hover:bg-[#EFBF04] hover:text-black transition text-2xl"
+        className="hidden sm:block absolute z-20 right-2 sm:right-4 top-1/2 -translate-y-1/2 p-2 rounded-full bg-black/40 hover:bg-[#EFBF04] hover:text-black transition text-2xl"
       >
         <LuChevronRight />
       </button>

@@ -10,8 +10,8 @@ const items = [
 
 export default function Experience() {
   return (
-    <section className="relative isolate flex items-center min-h-screen text-white bg-black">
-      <img src={expPhoto} alt="" className="absolute -z-10 w-full h-screen object-cover" />
+    <section className="relative isolate flex items-center min-h-svh text-white bg-black">
+      <img src={expPhoto} alt="" className="absolute inset-0 -z-10 w-full h-full object-cover" />
       <div className="w-full px-4 sm:px-8 lg:px-16 py-16">
         <h4 className="text-[#EFBF04]">WHY CHOOSE LUXÉ PARFUM</h4>
         <h2 className="text-3xl sm:text-4xl lg:text-5xl mt-6 uppercase">AN EXPERIENCE WORTHY OF YOU</h2>

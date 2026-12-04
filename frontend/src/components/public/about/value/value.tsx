@@ -21,7 +21,7 @@ export default function Value() {
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 mt-12 text-white/80 bg-black/40">
                     {items.map((it) => (
-                        <div key={it.title} className="flex items-center p-4 gap-3 border border-[#EFBF04]">
+                        <div key={it.title} className="flex items-center p-4 gap-3 text-left border border-[#EFBF04]">
                             <div className="shrink-0 text-[#EFBF04] text-5xl">{it.icon}</div>
                             <div>
                                 <h3 className="text-[#EFBF04] text-base sm:text-lg font-bold">{it.title}</h3>

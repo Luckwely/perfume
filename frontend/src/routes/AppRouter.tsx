@@ -1,4 +1,5 @@
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { useEffect } from "react";
+import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import HomePage from "../pages/public/HomePage";
 import ShopPage from "../pages/public/ShopPage";
 import Navigation from "../components/public/nav/navigation";
@@ -7,10 +8,19 @@ import BrandPage from "../pages/public/BrandPage";
 import AboutUsPage from "../pages/public/AboutUsPage";
 import ContactPage from "../pages/public/ContactPage";
 
+function ScrollToTop() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  return null;
+}
+
 export default function AppRouter() {
   return (
     <>
       <BrowserRouter>
+        <ScrollToTop />
         <Navigation />
         <Routes>
           <Route index element={<HomePage />} />
